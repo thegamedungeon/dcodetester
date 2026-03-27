@@ -1,0 +1,14 @@
+start dcode process
+
+this is how you write a comment / COMMENT
+
+background "#39FF14"
+create object circle "#000000" / ID "middle circle"
+center "middle circle"
+
+that shows three attached processes / COMMENT
+
+Wiggle my jesus / ID "text1"
+center "text1"
+
+stop dcode process
