@@ -1,0 +1,14 @@
+start dcode process
+
+spawn object RAGDOLL / ID "ragdoll"
+control with tap
+  
+sense tap MULTI
+
+ground = BROWSER-BARRIER / ID "walls"
+
+if "ragdoll" touches "walls"
+  ragdoll
+end
+
+stop dcode process
